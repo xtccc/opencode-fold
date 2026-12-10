@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json.schemastore.org/package.json",
+  "name": "opencode-fold",
+  "version": "0.1.0",
+  "description": "One key expands or collapses reasoning and tool activity in the OpenCode TUI",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "tui",
+    "transcript",
+    "thinking"
+  ],
+  "exports": {
+    ".": "./tui.js",
+    "./tui": "./tui.js"
+  },
+  "files": [
+    "tui.js",
+    "README.md"
+  ]
+}
